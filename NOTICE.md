@@ -1,3 +1,3 @@
 # Release status
 
-Public research code release. No public software license has been selected. Third-party models, publications and derived text need separate review before distribution. The benchmark includes paper excerpts. Do not publish credentials, service configurations, private datasets or checkpoints.
+No public software license has been selected. The corpus and benchmark include third-party publication text. No blanket license is granted for those materials. Check applicable rights before reuse. The benchmark answers are public. Exclude all benchmark material from training and model selection.

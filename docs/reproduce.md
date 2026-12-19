@@ -4,7 +4,7 @@ Run from the repository root. Use Python 3.10–3.12 without optimization flags.
 
 ## Evaluation
 
-Place blind.jsonl and gold.jsonl in evaluation/. The inference program reads only the blind data. Start each run in a fresh process. Supply the original Qwen3.5-9B-Base directory and the trained LoRA paths. The model checkpoints correspond to V1 step 1169, its second epoch step 1169, and independent V2 step 931.
+The benchmark is included in evaluation/. The inference program reads only the blind data. Start each run in a fresh process. Supply the original Qwen3.5-9B-Base directory and the trained LoRA paths. The model checkpoints correspond to V1 step 1169, its second epoch step 1169, and independent V2 step 931.
 
 ```bash
 set -eu
@@ -59,4 +59,4 @@ The historical correction removes four excluded DOIs before seeded random packin
 
 ## Offline verification
 
-With all local review assets present, run python check.py from the root before changing files. This verifies SHA256 and recomputes metric counts and intervals. Keep new predictions in a separate directory for comparison. For the historical V1 rebuild, create work/v1 before redirecting synthesis output. The private API pool configuration and historical caches are intentionally absent.
+After extracting the V2 release archive, run python check.py from the root before changing files. This verifies SHA256 and recomputes metric counts and intervals. Keep new predictions in a separate directory for comparison. For the historical V1 rebuild, create work/v1 before redirecting synthesis output. The private API pool configuration and historical caches are intentionally absent.
