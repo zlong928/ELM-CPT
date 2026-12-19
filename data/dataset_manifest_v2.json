@@ -1,0 +1,22 @@
+{
+  "tokenizer_sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "status": "UNVERIFIED",
+  "mode": "real_synthesized",
+  "tokenizer_mode": "Qwen3.5-9B-Base:fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927",
+  "units_total": 51873,
+  "closed_book_packs": 245,
+  "packed_4096_sequences": 14886,
+  "total_tokens": 57807916,
+  "decoupled_metrics": {
+    "1_qa_bearing_seq_pct": 38.83,
+    "1_zero_qa_seq_pct": 61.17,
+    "2_avg_qa_per_4096_seq": 1.51,
+    "2_avg_tokens_per_qa": 80.5,
+    "3_qa_only_token_share_pct": 3.12,
+    "3_synthetic_block_token_share_pct": 3.39
+  },
+  "review_token_share_pct": 12.34,
+  "avg_tokens_per_4096_seq": 3883.4,
+  "max_tokens_per_4096_seq": 4080,
+  "sha256": "a5ab35932eeae07f11b9b2b83d3f70f3d06d426d186c02abb0a9f46875654ff1"
+}

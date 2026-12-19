@@ -1,0 +1,134 @@
+{
+  "1": {
+    "name": "Reported non-procedural numerical result and units",
+    "prompt": "Reported non-procedural numerical result and units. Report the observed value with units and scope. Avoid procedures. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "2": {
+    "name": "Table comparison across rows",
+    "prompt": "Table comparison across rows. Compare entries from two rows with identical units. Name both subjects. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "3": {
+    "name": "Interpret quantitative relationship between reported observations",
+    "prompt": "Interpret quantitative relationship between reported observations. Give both observations and the signed difference in matching units. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "7": {
+    "name": "How would changing a logical assumption affect the inference",
+    "prompt": "How would changing a logical assumption affect the inference. Change one logical premise and delimit what follows. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "8": {
+    "name": "How does differing study context limit interpretation",
+    "prompt": "How does differing study context limit interpretation. Identify a contextual difference that limits a comparison. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "9": {
+    "name": "Counterfactual generalization outside the evidence",
+    "prompt": "Counterfactual generalization outside the evidence. Identify an extrapolation unsupported by the data. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "10": {
+    "name": "Tradeoff between reported properties",
+    "prompt": "Tradeoff between reported properties. Name both properties and supporting observations. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "11": {
+    "name": "Competing objectives in the paper",
+    "prompt": "Competing objectives in the paper. Explain tension between reported objectives. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "12": {
+    "name": "Limitations explicitly reported",
+    "prompt": "Limitations explicitly reported. Identify a stated limitation and consequence. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "13": {
+    "name": "Check a numerical claim",
+    "prompt": "Check a numerical claim. Evaluate one declarative scientific assertion. Supported needs direct evidence, Refuted needs direct contradiction, Insufficient Evidence needs an identified gap. Never mistake absence for contradiction."
+  },
+  "14": {
+    "name": "Check causal attribution",
+    "prompt": "Check causal attribution. Evaluate one declarative scientific assertion. Supported needs direct evidence, Refuted needs direct contradiction, Insufficient Evidence needs an identified gap. Never mistake absence for contradiction."
+  },
+  "15": {
+    "name": "Check overgeneralization",
+    "prompt": "Check overgeneralization. Evaluate one declarative scientific assertion. Supported needs direct evidence, Refuted needs direct contradiction, Insufficient Evidence needs an identified gap. Never mistake absence for contradiction."
+  },
+  "16": {
+    "name": "Extract core ELM concepts as named fields",
+    "prompt": "Extract core ELM concepts as named fields. Use labeled concept fields. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "17": {
+    "name": "Identify reported stimulus and observed response as fields",
+    "prompt": "Identify reported stimulus and observed response as fields. Use labeled stimulus and observation fields. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "18": {
+    "name": "Extract research subject and measured outcome as fields",
+    "prompt": "Extract research subject and measured outcome as fields. Use labeled subject and outcome fields. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "19": {
+    "name": "Compare two study subjects",
+    "prompt": "Compare two study subjects. Compare subjects on a common outcome. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "20": {
+    "name": "Compare material classes",
+    "prompt": "Compare material classes. Compare material properties on the same basis. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "21": {
+    "name": "Compare living and conventional materials",
+    "prompt": "Compare living and conventional materials. Compare reported evidence with a conventional comparator. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "22": {
+    "name": "Identify unexpected observation",
+    "prompt": "Identify unexpected observation. Contrast expectation with observation. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "23": {
+    "name": "Distinguish author explanation from observation",
+    "prompt": "Distinguish author explanation from observation. Separate authors' explanation from observed fact. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "24": {
+    "name": "Assess uncertainty about competing explanations",
+    "prompt": "Assess uncertainty about competing explanations. Identify uncertainty without inventing an explanation. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "25": {
+    "name": "Explain explicitly reported cross-scale links",
+    "prompt": "Explain explicitly reported cross-scale links. Require two explicit linked observations. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "26": {
+    "name": "Explain structure-property association",
+    "prompt": "Explain structure-property association. Identify the association without claiming causation. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "27": {
+    "name": "Trace reported stimulus-response logic",
+    "prompt": "Trace reported stimulus-response logic. Describe only the reported conceptual relationship. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "28": {
+    "name": "General scientific principle",
+    "prompt": "General scientific principle. Explain a general principle without paper references. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "29": {
+    "name": "General conceptual tradeoff",
+    "prompt": "General conceptual tradeoff. Explain competing goals without paper references. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "30": {
+    "name": "Review-level conceptual framework",
+    "prompt": "Review-level conceptual framework. Summarize a conceptual framework without paper references. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "31": {
+    "name": "Classify functional paradigm with evidence",
+    "prompt": "Classify functional paradigm with evidence. Name a category and justify with a criterion. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "32": {
+    "name": "Identify stated translation barrier",
+    "prompt": "Identify stated translation barrier. Identify an explicitly stated limitation to transfer. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "33": {
+    "name": "Identify scope of applicability",
+    "prompt": "Identify scope of applicability. State where the conclusion applies and where evidence ends. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "34": {
+    "name": "Evaluate what characterization evidence establishes",
+    "prompt": "Evaluate what characterization evidence establishes. Explain what the measurement can establish. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "35": {
+    "name": "Evaluate what the reported comparison controls for",
+    "prompt": "Evaluate what the reported comparison controls for. Describe what the comparison controls for. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  },
+  "36": {
+    "name": "Assess strength of evidence for long-term stability",
+    "prompt": "Assess strength of evidence for long-term stability. Distinguish observed duration from longer claims. Use explicit source evidence and preserve qualifiers. Skip if the excerpt cannot support this task."
+  }
+}

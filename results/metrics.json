@@ -1,0 +1,572 @@
+{
+  "counts": {
+    "base": {
+      "all": {
+        "n": 693,
+        "exact": 191,
+        "format": 0,
+        "joint": 0
+      },
+      "environment": {
+        "n": 293,
+        "exact": 78,
+        "format": 0,
+        "joint": 0
+      },
+      "linked": {
+        "n": 592,
+        "exact": 157,
+        "format": 0,
+        "joint": 0
+      },
+      "claim": {
+        "n": 390,
+        "exact": 15,
+        "format": 0,
+        "joint": 0,
+        "label": 252,
+        "zero": 293,
+        "flex_joint": 211
+      },
+      "linked_claim": {
+        "n": 343,
+        "exact": 11,
+        "format": 0,
+        "joint": 0,
+        "label": 216,
+        "zero": 252,
+        "flex_joint": 185
+      },
+      "supported": {
+        "n": 130,
+        "exact": 0,
+        "format": 0,
+        "joint": 0,
+        "label": 119,
+        "zero": 119,
+        "flex_joint": 104
+      },
+      "short": {
+        "n": 162,
+        "exact": 91,
+        "format": 0,
+        "joint": 0
+      },
+      "linked_short": {
+        "n": 134,
+        "exact": 76,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent": {
+        "n": 101,
+        "exact": 34,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent_claim": {
+        "n": 47,
+        "exact": 4,
+        "format": 0,
+        "joint": 0,
+        "label": 36,
+        "zero": 41,
+        "flex_joint": 26
+      },
+      "refuted": {
+        "n": 130,
+        "exact": 7,
+        "format": 0,
+        "joint": 0,
+        "label": 125,
+        "zero": 125,
+        "flex_joint": 107
+      },
+      "biomanufacturing": {
+        "n": 280,
+        "exact": 75,
+        "format": 0,
+        "joint": 0
+      },
+      "unknown": {
+        "n": 130,
+        "exact": 8,
+        "format": 0,
+        "joint": 0,
+        "label": 8,
+        "zero": 49,
+        "flex_joint": 0
+      },
+      "adjacent_short": {
+        "n": 28,
+        "exact": 15,
+        "format": 0,
+        "joint": 0
+      },
+      "health": {
+        "n": 103,
+        "exact": 34,
+        "format": 0,
+        "joint": 0
+      },
+      "compare": {
+        "n": 141,
+        "exact": 85,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent_compare": {
+        "n": 26,
+        "exact": 15,
+        "format": 0,
+        "joint": 0
+      },
+      "linked_compare": {
+        "n": 115,
+        "exact": 70,
+        "format": 0,
+        "joint": 0
+      },
+      "health_scilit": {
+        "n": 17,
+        "exact": 4,
+        "format": 0,
+        "joint": 0
+      }
+    },
+    "v1": {
+      "all": {
+        "n": 693,
+        "exact": 258,
+        "format": 0,
+        "joint": 0
+      },
+      "environment": {
+        "n": 293,
+        "exact": 95,
+        "format": 0,
+        "joint": 0
+      },
+      "linked": {
+        "n": 592,
+        "exact": 214,
+        "format": 0,
+        "joint": 0
+      },
+      "claim": {
+        "n": 390,
+        "exact": 123,
+        "format": 0,
+        "joint": 0,
+        "label": 264,
+        "zero": 271,
+        "flex_joint": 126
+      },
+      "linked_claim": {
+        "n": 343,
+        "exact": 102,
+        "format": 0,
+        "joint": 0,
+        "label": 226,
+        "zero": 232,
+        "flex_joint": 111
+      },
+      "supported": {
+        "n": 130,
+        "exact": 53,
+        "format": 0,
+        "joint": 0,
+        "label": 129,
+        "zero": 129,
+        "flex_joint": 66
+      },
+      "short": {
+        "n": 162,
+        "exact": 75,
+        "format": 0,
+        "joint": 0
+      },
+      "linked_short": {
+        "n": 134,
+        "exact": 66,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent": {
+        "n": 101,
+        "exact": 44,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent_claim": {
+        "n": 47,
+        "exact": 21,
+        "format": 0,
+        "joint": 0,
+        "label": 38,
+        "zero": 39,
+        "flex_joint": 15
+      },
+      "refuted": {
+        "n": 130,
+        "exact": 62,
+        "format": 0,
+        "joint": 0,
+        "label": 127,
+        "zero": 127,
+        "flex_joint": 60
+      },
+      "biomanufacturing": {
+        "n": 280,
+        "exact": 116,
+        "format": 0,
+        "joint": 0
+      },
+      "unknown": {
+        "n": 130,
+        "exact": 8,
+        "format": 0,
+        "joint": 0,
+        "label": 8,
+        "zero": 15,
+        "flex_joint": 0
+      },
+      "adjacent_short": {
+        "n": 28,
+        "exact": 9,
+        "format": 0,
+        "joint": 0
+      },
+      "health": {
+        "n": 103,
+        "exact": 43,
+        "format": 0,
+        "joint": 0
+      },
+      "compare": {
+        "n": 141,
+        "exact": 60,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent_compare": {
+        "n": 26,
+        "exact": 14,
+        "format": 0,
+        "joint": 0
+      },
+      "linked_compare": {
+        "n": 115,
+        "exact": 46,
+        "format": 0,
+        "joint": 0
+      },
+      "health_scilit": {
+        "n": 17,
+        "exact": 4,
+        "format": 0,
+        "joint": 0
+      }
+    },
+    "r2": {
+      "all": {
+        "n": 693,
+        "exact": 346,
+        "format": 0,
+        "joint": 0
+      },
+      "environment": {
+        "n": 293,
+        "exact": 142,
+        "format": 0,
+        "joint": 0
+      },
+      "linked": {
+        "n": 592,
+        "exact": 292,
+        "format": 0,
+        "joint": 0
+      },
+      "claim": {
+        "n": 390,
+        "exact": 209,
+        "format": 0,
+        "joint": 0,
+        "label": 271,
+        "zero": 274,
+        "flex_joint": 56
+      },
+      "linked_claim": {
+        "n": 343,
+        "exact": 179,
+        "format": 0,
+        "joint": 0,
+        "label": 233,
+        "zero": 236,
+        "flex_joint": 49
+      },
+      "supported": {
+        "n": 130,
+        "exact": 94,
+        "format": 0,
+        "joint": 0,
+        "label": 130,
+        "zero": 130,
+        "flex_joint": 31
+      },
+      "short": {
+        "n": 162,
+        "exact": 77,
+        "format": 0,
+        "joint": 0
+      },
+      "linked_short": {
+        "n": 134,
+        "exact": 67,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent": {
+        "n": 101,
+        "exact": 54,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent_claim": {
+        "n": 47,
+        "exact": 30,
+        "format": 0,
+        "joint": 0,
+        "label": 38,
+        "zero": 38,
+        "flex_joint": 7
+      },
+      "refuted": {
+        "n": 130,
+        "exact": 100,
+        "format": 0,
+        "joint": 0,
+        "label": 126,
+        "zero": 126,
+        "flex_joint": 25
+      },
+      "biomanufacturing": {
+        "n": 280,
+        "exact": 147,
+        "format": 0,
+        "joint": 0
+      },
+      "unknown": {
+        "n": 130,
+        "exact": 15,
+        "format": 0,
+        "joint": 0,
+        "label": 15,
+        "zero": 18,
+        "flex_joint": 0
+      },
+      "adjacent_short": {
+        "n": 28,
+        "exact": 10,
+        "format": 0,
+        "joint": 0
+      },
+      "health": {
+        "n": 103,
+        "exact": 49,
+        "format": 0,
+        "joint": 0
+      },
+      "compare": {
+        "n": 141,
+        "exact": 60,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent_compare": {
+        "n": 26,
+        "exact": 14,
+        "format": 0,
+        "joint": 0
+      },
+      "linked_compare": {
+        "n": 115,
+        "exact": 46,
+        "format": 0,
+        "joint": 0
+      },
+      "health_scilit": {
+        "n": 17,
+        "exact": 8,
+        "format": 0,
+        "joint": 0
+      }
+    },
+    "v2": {
+      "all": {
+        "n": 693,
+        "exact": 335,
+        "format": 0,
+        "joint": 0
+      },
+      "environment": {
+        "n": 293,
+        "exact": 136,
+        "format": 0,
+        "joint": 0
+      },
+      "linked": {
+        "n": 592,
+        "exact": 284,
+        "format": 0,
+        "joint": 0
+      },
+      "claim": {
+        "n": 390,
+        "exact": 193,
+        "format": 0,
+        "joint": 0,
+        "label": 289,
+        "zero": 290,
+        "flex_joint": 31
+      },
+      "linked_claim": {
+        "n": 343,
+        "exact": 166,
+        "format": 0,
+        "joint": 0,
+        "label": 249,
+        "zero": 250,
+        "flex_joint": 27
+      },
+      "supported": {
+        "n": 130,
+        "exact": 98,
+        "format": 0,
+        "joint": 0,
+        "label": 130,
+        "zero": 130,
+        "flex_joint": 30
+      },
+      "short": {
+        "n": 162,
+        "exact": 80,
+        "format": 0,
+        "joint": 0
+      },
+      "linked_short": {
+        "n": 134,
+        "exact": 69,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent": {
+        "n": 101,
+        "exact": 51,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent_claim": {
+        "n": 47,
+        "exact": 27,
+        "format": 0,
+        "joint": 0,
+        "label": 40,
+        "zero": 40,
+        "flex_joint": 4
+      },
+      "refuted": {
+        "n": 130,
+        "exact": 61,
+        "format": 0,
+        "joint": 0,
+        "label": 125,
+        "zero": 125,
+        "flex_joint": 1
+      },
+      "biomanufacturing": {
+        "n": 280,
+        "exact": 142,
+        "format": 0,
+        "joint": 0
+      },
+      "unknown": {
+        "n": 130,
+        "exact": 34,
+        "format": 0,
+        "joint": 0,
+        "label": 34,
+        "zero": 35,
+        "flex_joint": 0
+      },
+      "adjacent_short": {
+        "n": 28,
+        "exact": 11,
+        "format": 0,
+        "joint": 0
+      },
+      "health": {
+        "n": 103,
+        "exact": 52,
+        "format": 0,
+        "joint": 0
+      },
+      "compare": {
+        "n": 141,
+        "exact": 62,
+        "format": 0,
+        "joint": 0
+      },
+      "adjacent_compare": {
+        "n": 26,
+        "exact": 13,
+        "format": 0,
+        "joint": 0
+      },
+      "linked_compare": {
+        "n": 115,
+        "exact": 49,
+        "format": 0,
+        "joint": 0
+      },
+      "health_scilit": {
+        "n": 17,
+        "exact": 5,
+        "format": 0,
+        "joint": 0
+      }
+    }
+  },
+  "linked_claim_delta_pp_ci95": {
+    "v2-base_label": [
+      9.621,
+      6.017,
+      13.45
+    ],
+    "v2-base_zero": [
+      -0.583,
+      -4.167,
+      2.924
+    ],
+    "v2-v1_label": [
+      6.706,
+      4.023,
+      9.749
+    ],
+    "v2-v1_zero": [
+      5.248,
+      2.736,
+      8.069
+    ],
+    "v2-r2_label": [
+      4.665,
+      1.775,
+      7.738
+    ],
+    "v2-r2_zero": [
+      4.082,
+      1.42,
+      7.018
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Please cite this software when reporting results."
+title: "ELM-CPT: Domain-Adaptive Continual Pretraining for Engineered Living Materials"
+authors:
+  - name: "ELM-CPT contributors"
+type: software
